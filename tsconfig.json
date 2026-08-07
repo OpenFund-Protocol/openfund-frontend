@@ -1,4 +1,10 @@
 {
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "lib": ["ES2022", "DOM"], 
+    "strict": true,
+  },
   "files": [],
   "references": [
     { "path": "./tsconfig.app.json" },
